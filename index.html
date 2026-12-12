@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tao Liu — Software & Systems Engineer</title>
+  <meta name="description" content="Personal developer portfolio, technical notes, and open-source software projects by Tao Liu (tao96)." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="#top">taoliu<span>.dev</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#notes">Notes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">Software &amp; Embedded Systems Developer</p>
+      <h1>Hi, I'm Tao Liu.</h1>
+      <p class="lead">
+        I build practical developer utilities, study machine learning and computer vision pipelines,
+        and document notes on Linux, Python, and systems engineering.
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">Explore Projects</a>
+        <a class="btn" href="https://github.com/tao96" target="_blank" rel="noopener noreferrer">GitHub @tao96</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>Focus Areas</h2>
+      <div class="grid three">
+        <article class="card">
+          <h3>Python &amp; ML Engineering</h3>
+          <p>Implementing core machine learning algorithms from first principles, building data pipelines, and experimenting with vision calibration workflows.</p>
+        </article>
+        <article class="card">
+          <h3>CLI &amp; Document Tooling</h3>
+          <p>Working with command-line automation, PDF bookmarking/conversion scripts, and cross-platform developer productivity workflows on Linux and Windows.</p>
+        </article>
+        <article class="card">
+          <h3>Embedded &amp; Imaging Systems</h3>
+          <p>Exploring camera ISP tuning, hardware-software integration, MATLAB plugins, and reliable engineering documentation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Repositories &amp; Study Collections</h2>
+      <div class="grid two">
+        <article class="card project">
+          <div class="project-head">
+            <h3>Machine Learning Notes</h3>
+            <span class="tag">Python / ML</span>
+          </div>
+          <p>Structured study notes and code exercises covering foundational machine learning concepts, linear models, neural networks, and optimization.</p>
+          <a class="card-link" href="https://github.com/tao96/Machine-learning-learning-notes" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <h3>Deep Learning From Scratch</h3>
+            <span class="tag">NumPy / Python</span>
+          </div>
+          <p>Hands-on implementations of neural network layers, backpropagation, and training loops built from scratch to verify mathematical intuition.</p>
+          <a class="card-link" href="https://github.com/tao96/DeepLearningFromScratch" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <h3>PDF &amp; CAJ Document Utilities</h3>
+            <span class="tag">CLI Tools</span>
+          </div>
+          <p>Command-line scripts for generating structured PDF outlines and converting legacy academic CAJ files into standard portable PDF documents.</p>
+          <a class="card-link" href="https://github.com/tao96/pdf-bookmark" target="_blank" rel="noopener noreferrer">View pdf-bookmark &rarr;</a>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <h3>MATLAB &amp; Algorithm Practice</h3>
+            <span class="tag">MATLAB / C++</span>
+          </div>
+          <p>Utility extensions for numerical prototyping alongside algorithm and data-structure coding exercises.</p>
+          <a class="card-link" href="https://github.com/tao96/matlab-plugin" target="_blank" rel="noopener noreferrer">View matlab-plugin &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="notes" class="section container">
+      <h2>Technical Stack</h2>
+      <div class="stack-list">
+        <span>Python</span>
+        <span>Node.js</span>
+        <span>C / C++</span>
+        <span>MATLAB</span>
+        <span>Linux</span>
+        <span>Git &amp; Shell</span>
+        <span>REST &amp; OpenAPI</span>
+        <span>Computer Vision</span>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <h2>Get in Touch</h2>
+        <p>Open to discussing software engineering, imaging/robotics systems, and open-source developer tools.</p>
+        <div class="contact-links">
+          <a href="https://github.com/tao96" target="_blank" rel="noopener noreferrer">GitHub: github.com/tao96</a>
+          <a href="mailto:liujw1996@163.com">Email: liujw1996@163.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year">2026</span> Tao Liu &middot; Built with static HTML &amp; CSS, hosted on GitHub Pages.</p>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
