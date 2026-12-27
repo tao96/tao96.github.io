@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tao — Developer Notes</title>
+  <meta name="description" content="Personal technical notes on Linux, networking, automation, and web utilities." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="#top">tao<span>.notes</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">Topics</a></li>
+        <li><a href="#stack">Stack</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">Developer Notes</p>
+      <h1>Hi, I'm Tao.</h1>
+      <p class="lead">
+        A minimal space for technical notes on Linux administration, networking,
+        automation scripts, and lightweight web tooling.
+      </p>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>Topics</h2>
+      <div class="grid three">
+        <article class="card">
+          <h3>Systems &amp; Linux</h3>
+          <p>Server configuration, TLS automation, reverse proxies, and self-hosted services.</p>
+        </article>
+        <article class="card">
+          <h3>CLI &amp; Automation</h3>
+          <p>Command-line workflows, scheduled sync utilities, and cross-platform scripting.</p>
+        </article>
+        <article class="card">
+          <h3>Web &amp; Cloud</h3>
+          <p>Static sites, DNS routing, CDN caching, and lightweight cloud deployments.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="stack" class="section container">
+      <h2>Tools</h2>
+      <div class="stack-list">
+        <span>Linux</span>
+        <span>Python</span>
+        <span>Node.js</span>
+        <span>Nginx</span>
+        <span>Git</span>
+        <span>Shell</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year">2026</span> Tao &middot; Built with static HTML &amp; CSS.</p>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
